@@ -1,6 +1,4 @@
-# Shanvi Agarwal -Portfolio# 
-
-Hey, I'm Shanvi! 👋
+# Shanvi Agarwal -Portfolio
 
 Aspiring Entrepreneur | AI & Technology Enthusiast | Creative Problem Solver
 
