@@ -1,8 +1,15 @@
-# Shanvi Agarwal – Portfolio
+# Shanvi Agarwal -Portfolio# 
 
-A scroll-driven, parallax portfolio built with plain HTML, CSS and JavaScript. No build step, no dependencies.
+Hey, I'm Shanvi! 👋
 
-## Files
-- `index.html` – content and structure
-- `style.css` – all styling (dark and light themes follow the visitor's system)
-- `script.js` – scroll scene, animations and the copy-email button
+Aspiring Entrepreneur | AI & Technology Enthusiast | Creative Problem Solver
+
+Welcome to my digital space!
+
+I'm someone who enjoys exploring technology, experimenting with ideas, and turning imagination into something meaningful.
+
+This portfolio is a reflection of my journey, the things I'm learning, the projects I'm building, and the ideas I'm excited to explore.
+
+I believe great things begin with curiosity, creativity, and the courage to build something new.
+
+Always learning. Always creating. Always evolving. ✨
